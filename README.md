@@ -1,2 +1,3 @@
 # Bash-recon-tool
-Automated reconnaisace tool for bug-bounty,scans domain with Amass,Gobuster,whois,nslookup,TestSSL and save results in different organized tools for easy accessibility.
+Description:This tool has been designed to automatically scan any domain with the default domain google.com using the following reconnaisance tools;nslookup,amass,gobuster,TestSSL,WHOIS.
+Advantage:It saves the time-stamped results of each scans into seperate organized files and fail gracefully if a tool is missing
